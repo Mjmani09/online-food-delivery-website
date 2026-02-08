@@ -177,3 +177,4 @@ food-delivery-website/
 - JWT tokens expire after 7 days
 - Passwords are hashed using bcryptjs with 10 salt rounds
 - The UI/UX has been preserved from the original design
+# online-food-delivery-website
