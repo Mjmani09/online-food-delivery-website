@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodies Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+    <!-- HEADER PART-->
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a class="logo"> MAMMA
+                <span>Foodies</span>
+            </a>
+
+            <!-- DK-MENU -->
+            <ul class="navlist flex gap-3">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+
+            <div class="Desk-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span> <!-- FIXED: sapn -> span -->
+                </a>
+                <a href="#" class="btn">
+                    Sign in
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                    &nbsp;
+                </a>
+                <a href="#" class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <!-- MOB-MENU -->
+            <ul class="mobile-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li>
+                    <a href="#" class="btn">
+                        Sign in
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                        &nbsp;
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECTION PART -->
+    <main>
+        <section>
+            <div class="Hero-section flex wrapper gap-4">
+                <div class="content">
+                    <h1>
+                        Enjoy
+                        Your Delicious
+                        <span>Food</span>
+                    </h1>
+                    <p class="para">
+                        Turning hunger into happiness,
+                        <br>delivery at a time.
+                    </p>
+                    <div class="flex gap-2">
+                        <a href="#" class="btn">Order now</a>
+                        <a href="#" class="social-icon ">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon ">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon ">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon ">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img src="images/Delivery-boy (2).png" alt="delivery-boy">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-content">
+                    <h5>Our services</h5>
+                    <h2>How Does it work?</h2>
+                </div>
+                <div class="flex mt-4 gap-4"> <!-- FIXED: removed extra text-content class -->
+                    <div class="service-card">
+                        <div class="image-container"> <!-- FIXED: removed extra dot . -->
+                            <img src="images/easy-to-order.png">
+                        </div>
+                        <h3>Easy to Order</h3>
+                        <p>You only need a few steps in ordering food.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="images/fast-delivery.png">
+                        </div>
+                        <h3>Fast Delivery</h3>
+                        <p>Delivery that is ontime even faster.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="images/best-quality.png">
+                        </div>
+                        <h3>Best Quality</h3>
+                        <p>Not only fast for us in quality is also number one.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-content">
+                    <h5>Our Menu</h5>
+                    <h2>The Most Popular</h2>
+                </div>
+                <div class="card=list text-center flex mt-4 gap-2">
+                    <!-- Products will load here -->
+                </div> 
+                <div class="cart-tab">
+                    <h4>Your Cart</h4>
+                    <div class="cart-list"></div> 
+                    <div class="total-container">
+                        <h4>Total:</h4>
+                        <h4 class="cart-total">$0.00</h4>
+                    </div>
+                    <div class="btn-container">
+                        <a href="#" class="close-btn">Close</a>
+                        <a href="#" class="check-btn">Check out</a>
+                    </div>
+                </div>
+            </div>
+        </section> <!-- FIXED: Closed this section properly -->
+
+        <section>
+            <div class="wrapper p-top flex gap-3">
+                <div class="image-container">
+                    <img src="images/Delivery-boy-ph.png">
+                </div>
+                <div class="review-container">
+                    <h5>Our reviews</h5>
+                    <h2>What they say?</h2>
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper mt-4">
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profilemj.jpeg">
+                                    </div>
+                                    <div>
+                                        <h4>Manish Marutagi</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">
+                                    Turning hunger into happiness, one delicious bite at a time. We bring freshly
+                                    prepared meals straight to your doorstep with care, speed, and unbeatable taste
+                                    you'll love every day.
+                                </p>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profile2.jpeg">
+                                    </div>
+                                    <div>
+                                        <h4>Sophia Andersion</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">
+                                    Good food brings people together. That's why we focus on quality ingredients,
+                                    perfect flavors, and quick delivery to make every meal a joyful experience.
+                                </p>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profile3.jpeg">
+                                    </div>
+                                    <div>
+                                        <h4>Olivia saith</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">
+                                    Craving something delicious? We make ordering easy and delivery fast, so you can
+                                    enjoy your favorite meals anytime, anywhere without the wait.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex-between">
+                            <a href="#" class="arroe swiper-button-prev-custom">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                            <a href="#" class="arroe swiper-button-next-custom">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top ">
+                <div class="app-container flex between ">
+                    <div class="image-container">
+                        <img src="images/mobile-app.png">
+                    </div>
+                    <div class="content">
+                        <h5>Our Application</h5>
+                        <h2>Simple Way To <br>Order Your Food</h2>
+                        <p class="para">
+                            Discover food wherever and whenever<br>
+                            and get your food delivery quickly.
+                        </p>
+                        <a href="#" class="btn">Get the App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-content">
+                    <h5>Our Subscribe</h5>
+                    <h2>
+                        Subscribe To Our<br>
+                        Newsletter
+                    </h2>
+                    <p class="para m-auto">
+                        We recommend you to subscribe our newspaper,<br>
+                        drop your email below to get daily update about us.
+                    </p>
+                </div>
+            </div>
+            <div class="input-container flex m-auto mt-4">
+                <input type="email" name="email" id="email" placeholder="Enter Your email address" autocomplete="off">
+                <a href="#" class="btn">Subscribe</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-inner gap-4">
+                <!-- LEFT SIDE -->
+                <div class="footer-left">
+                    <a href="#" class="logo">
+                        <span class="logo-main">MAMMA</span>
+                        <span class="logo-sub">Foodies</span>
+                        <span class="logo-emoji">🍕🍔</span>
+                    </a>
+                    <p class="footer-text">
+                        Turning hunger into happiness,<br>
+                        delivery at a time.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-google-plus-g"></i></a>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="footer-links">
+                    <div>
+                        <h4>Company</h4>
+                        <a href="#" class="footer-link">Special</a>
+                        <a href="#" class="footer-link">Popular</a>
+                        <a href="#" class="footer-link">Category</a>
+                    </div>
+                    <div>
+                        <h4>Our Menu</h4>
+                        <a href="#" class="footer-link">Why MAMMA Foodies</a>
+                        <a href="#" class="footer-link">Partner With Us</a>
+                        <a href="#" class="footer-link">About Us</a>
+                        <a href="#" class="footer-link">FAQ's</a>
+                    </div>
+                    <div>
+                        <h4>Support</h4>
+                        <a href="#" class="footer-link">Account</a>
+                        <a href="#" class="footer-link">Support Center</a>
+                        <a href="#" class="footer-link">Feedback</a>
+                        <a href="#" class="footer-link">Contacts</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</body>
+</html>

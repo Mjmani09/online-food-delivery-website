@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      body {
+        min-height: 100vh;
+        background:
+          linear-gradient(135deg, #fffdf7 0%, #ffe5b4 100%),
+          repeating-linear-gradient(135deg, rgba(242,189,18,0.04) 0 20px, transparent 20px 40px);
+        background-blend-mode: lighten;
+        position: relative;
+        overflow-x: hidden;
+      }
+      /* Subtle restaurant feel: soft warm gradient and faint gold stripes */
+      /* You can add a faint fork & knife SVG as a watermark if desired */
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: 0;
+        z-index: 0;
+        pointer-events: none;
+        opacity: 0.07;
+        background: url('data:image/svg+xml;utf8,<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g opacity="0.13"><rect x="55" y="20" width="10" height="60" rx="5" fill="%23d32f2f"/><rect x="80" y="20" width="10" height="60" rx="5" fill="%23f2bd12"/><rect x="30" y="20" width="10" height="60" rx="5" fill="%23d32f2f"/></g></svg>');
+        background-repeat: repeat;
+        background-size: 120px 120px;
+      }
+    </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="MAMMA Foodies - Food Delivery Website" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <title>MAMMA Foodies - Food Delivery</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
